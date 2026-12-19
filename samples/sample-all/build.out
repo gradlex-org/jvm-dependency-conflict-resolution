@@ -36,7 +36,7 @@ compileClasspath - Compile classpath for source set 'main'.
 |    \--- com.itextpdf:itextpdf:5.5.6
 +--- com.github.spotbugs:spotbugs-annotations:4.10.5
 |    \--- com.google.code.findbugs:jsr305:3.0.2
-+--- com.github.stephenc.jcip:jcip-annotations:1.0-1 -> net.jcip:jcip-annotations:1.0
++--- com.github.stephenc.jcip:jcip-annotations:1.0-1
 +--- com.google.code.findbugs:annotations:3.0.1 -> com.github.spotbugs:spotbugs-annotations:4.10.5 (*)
 +--- com.google.code.findbugs:findbugs-annotations:3.0.1 -> com.github.spotbugs:spotbugs-annotations:4.10.5 (*)
 +--- com.google.guava:guava-jdk5:17.0 -> com.google.guava:guava:33.7.2-jre
@@ -141,7 +141,7 @@ compileClasspath - Compile classpath for source set 'main'.
 +--- javax.xml.bind:jaxb-api:2.3.1
 |    \--- javax.activation:javax.activation-api:1.2.0
 +--- javax.xml.soap:javax.xml.soap-api:1.4.0
-+--- javax.xml.stream:stax-api:1.0-2 -> stax:stax-api:1.0.1
++--- javax.xml.stream:stax-api:1.0-2
 +--- javax.xml.ws:jaxws-api:2.3.1
 |    +--- javax.xml.bind:jaxb-api:2.3.1 (*)
 |    +--- javax.xml.soap:javax.xml.soap-api:1.4.0
@@ -160,7 +160,7 @@ compileClasspath - Compile classpath for source set 'main'.
 +--- net.java.dev.jna:jna-platform:5.19.1 -> net.java.dev.jna:jna-platform-jpms:5.19.1 (*)
 +--- net.java.dev.jna:jna:5.19.1 -> net.java.dev.jna:jna-jpms:5.19.1
 +--- net.java.dev.jna:platform:3.5.2 -> net.java.dev.jna:jna-platform-jpms:5.19.1 (*)
-+--- net.jcip:jcip-annotations:1.0
++--- net.jcip:jcip-annotations:1.0 -> com.github.stephenc.jcip:jcip-annotations:1.0-1
 +--- net.jpountz.lz4:lz4:1.3 -> at.yawk.lz4:lz4-java:1.14.1
 +--- org.apache.commons:commons-csv:1.14.1 -> org.apache.solr:solr-commons-csv:3.5.0
 |    \--- org.slf4j:slf4j-api:1.6.1 -> 2.0.20 (*)
@@ -299,7 +299,7 @@ compileClasspath - Compile classpath for source set 'main'.
 +--- org.bouncycastle:bcutil-jdk18on:1.87 (*)
 +--- org.bouncycastle:bcutil-lts8on:2.73.13 -> org.bouncycastle:bcutil-jdk18on:1.87 (*)
 +--- org.codehaus.woodstox:woodstox-core-asl:4.4.1
-|    +--- javax.xml.stream:stax-api:1.0-2 -> stax:stax-api:1.0.1
+|    +--- javax.xml.stream:stax-api:1.0-2
 |    \--- org.codehaus.woodstox:stax2-api:3.1.4
 +--- org.codehaus.woodstox:woodstox-core-lgpl:4.4.1 -> org.codehaus.woodstox:woodstox-core-asl:4.4.1 (*)
 +--- org.codehaus.woodstox:wstx-asl:4.0.6 -> org.codehaus.woodstox:woodstox-core-asl:4.4.1 (*)
@@ -347,7 +347,7 @@ compileClasspath - Compile classpath for source set 'main'.
 +--- org.springframework:spring-jcl:6.2.19 -> org.slf4j:jcl-over-slf4j:2.0.20 (*)
 +--- postgresql:postgresql:9.1-901-1.jdbc4 -> org.postgresql:postgresql:42.7.15
 +--- servletapi:servletapi:2.4-20040521 -> javax.servlet:javax.servlet-api:4.0.1
-+--- stax:stax-api:1.0.1
++--- stax:stax-api:1.0.1 -> javax.xml.stream:stax-api:1.0-2
 +--- velocity:velocity:1.5 -> org.apache.velocity:velocity-engine-core:2.4.1 (*)
 +--- woodstox:wstx-asl:3.2.7 -> org.codehaus.woodstox:woodstox-core-asl:4.4.1 (*)
 +--- woodstox:wstx-lgpl:2.9.3 -> org.codehaus.woodstox:woodstox-core-asl:4.4.1 (*)
