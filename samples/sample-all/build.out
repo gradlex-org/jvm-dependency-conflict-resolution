@@ -51,9 +51,9 @@ compileClasspath - Compile classpath for source set 'main'.
 +--- com.lowagie:itext:4.2.2 (*)
 +--- com.mchange:c3p0:0.15.1 (*)
 +--- com.mchange:mchange-commons-java:0.7.1
-+--- com.miglayout:miglayout-swing:11.5.2
-|    \--- com.miglayout:miglayout-core:11.5.2
-+--- com.miglayout:miglayout:3.7.4 -> com.miglayout:miglayout-swing:11.5.2 (*)
++--- com.miglayout:miglayout-swing:11.5.3
+|    \--- com.miglayout:miglayout-core:11.5.3
++--- com.miglayout:miglayout:3.7.4 -> com.miglayout:miglayout-swing:11.5.3 (*)
 +--- com.mysql:mysql-connector-j:26.10.0
 |    \--- com.google.protobuf:protobuf-java:4.36.1
 +--- com.sun.activation:jakarta.activation:2.0.1 -> jakarta.activation:jakarta.activation-api:2.1.4
